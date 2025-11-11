@@ -1,0 +1,56 @@
+ 
+    /* Section Title */
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: bold;
+    }
+
+    /* Feature Boxes */
+    .feature-box {
+      background: #f9f9f9;
+      padding: 25px;
+      border-radius: 6px;
+      text-align: center;
+      transition: all 0.3s ease-in-out;
+    }
+    .feature-box i {
+      font-size: 40px;
+      color: #7e57c2;
+      margin-bottom: 10px;
+    }
+    .feature-box:hover {
+      background: #f1f1f1;
+      transform: translateY(-5px);
+    }
+
+    /* Purple Offer Section */
+    .offer-section {
+      background-color: #7e57c2;
+      color: white;
+      padding: 50px;
+      border-radius: 10px;
+      margin-top: 40px;
+    }
+    .offer-section img {
+      max-width: 100%;
+    }
+    .offer-section .btn {
+      margin-right: 10px;
+      padding: 10px 20px;
+      font-weight: 500;
+    }
+    .btn-buy {
+      background-color: white;
+      color: #7e57c2;
+      border: none;
+    }
+    .btn-more {
+      background-color: transparent;
+      border: 1px solid white;
+      color: white;
+    }
+    .btn-more:hover {
+      background-color: white;
+      color: #7e57c2;
+    }
